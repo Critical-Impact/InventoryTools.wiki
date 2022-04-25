@@ -1,1 +1,1 @@
-Welcome to the InventoryTools wiki!
+Welcome to the Inventory Tools wiki!
