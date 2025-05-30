@@ -1,1 +1,1 @@
-Welcome to the Allagan Tools wiki!
+### Welcome to the Allagan Tools wiki!
